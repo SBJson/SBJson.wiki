@@ -9,13 +9,13 @@ Who uses this framework? The big three: Apple, Google and Yahoo! for starters. B
 
 Below is a list of other users:
 
-## !TwitterFon
+## TwitterFon
 
 http://www.naan.net/trac/wiki/TwitterFon
 
 A simple, fast Twitter Client for your iPhone and iPod Touch. Available through the iPhone App Store.
 
-## !SmugMugExport
+## SmugMugExport
 http://trac.aarone.org/smexport/
 
 Lets you export photos to [http://smugmug.com/ SmugMug] directly from iPhoto.
@@ -25,7 +25,7 @@ http://code.google.com/p/couchfs/
 
 CouchFS is a MacFUSE file system that allows you access to CouchDB databases and files. Using CouchFS will allow you to mount your CouchDB system and edit/browse CouchDB files like any typical file on your OS X file system.
 
-## !WimFramework
+## WimFramework
 http://code.google.com/p/wimframework/
 
 This Objective-C/Cocoa wrapper implements the logic for AOL's openAIM WIM protocol.
@@ -43,12 +43,12 @@ Twitter search for your iPhone. Summizer quickly and easily tracks Twitter and f
 ## iPeng
 http://penguinlovesmusic.de/ and http://code.google.com/p/ipeng/
 
-It’s the ultimate remote control software for Logitech® Squeezebox™ players and the !SqueezeCenter server. Have full control over the music all over your home with your iPhone or iPod touch.
+It’s the ultimate remote control software for Logitech® Squeezebox™ players and the SqueezeCenter server. Have full control over the music all over your home with your iPhone or iPod touch.
 
-## !QuickConnectiPhone and !QuickConnectMac
+## QuickConnectiPhone and QuickConnectMac
 [http://sourceforge.net/forum/forum.php?forum_id=898569 QuickConnectiPhone] and [http://sourceforge.net/forum/forum.php?forum_id=888845 QuickConnectMac]
 
-These both use it for communication between the !JavaScript and Objective-C sides of applications. They are a framework that allows you to write your application in !JavaScript and still have it be installable. It is kinda like 'Air for the iPhone/Mac'.
+These both use it for communication between the JavaScript and Objective-C sides of applications. They are a framework that allows you to write your application in JavaScript and still have it be installable. It is kinda like 'Air for the iPhone/Mac'.
 
 ## Brackets for iPhone
 http://www.mustacheinc.com/brackets
