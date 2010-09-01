@@ -1,4 +1,3 @@
-
 ## Where is the best place to ask questions?
 
 It depends on the question, but [the mailing list](http://groups.google.com/group/json-framework) is probably your best bet. I am not always available and the group has a lot of knowledgable people that might be able to answer in my place.
@@ -42,7 +41,7 @@ To help you figure out what the error is you may find it handy to use the `error
         NSLog(@"Error trace: %@", parser.errorTrace);
 ```
 
-### How to get errorTrace when using `-[NSString JSONValue]`
+### How to get errorTrace when using -[NSString JSONValue]
 
 You're in luck. For versions 2.2 and above the error trace will automatically be printed to the Console log.
 
