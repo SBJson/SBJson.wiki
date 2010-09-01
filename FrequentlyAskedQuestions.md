@@ -21,6 +21,8 @@ Simulator/User/Applications/FC6355D7-960A-4E5F-8003-AA36B561C260/HelloNavigation
 I'm guessing this is this on an iOS device. Dynamic libraries are not supported on iOS. You must link to the libjson target or include the code for the framework directly in your application.
 
 
+
+
 ## The parser fails to parse string X
 
 Are you *sure* it's legal JSON? This framework is really strict, so won't accept stuff that (apparently) several validators accepts. In particular, literal TAB, NEWLINE or CARRIAGE RETURN (and all other control characters) characters in string tokens are disallowed, but can be very difficult to spot. (These characters are allowed *between* tokens, of course.)
@@ -55,4 +57,40 @@ The new (3.0) linker apparently has a bug that causes `-ObjC` to not be processe
 The solution is to include the linker flag `-all_load` in addition to `-ObjC`. If that is not an option, you could try to use the `SBJsonParser`  or `SBJsonWriter` objects directly rather than the category methods.
 
 (Thanks to Greg Pasquariello)
+
+## Are there any tutorials?
+
+Yes there are! These are all tutorials provided by third-party people:
+
+* [JSON Framework for iPhone](http://iphonedevelopertips.com/networking/json-framework-for-iphone.html) - a Flickr tutorial in three parts by John Muchow.
+* [JSON Over HTTP On The iPhone](http://www.mobileorchard.com/tutorial-json-over-http-on-the-iphone/) - by Dan Grigsby.
+* [AS3 to Cocoa touch: JSON](http://andyj.be.s79833.gridserver.com/blog/?p=52) by Andy Jacobs.
+
+## Can I link to the framework rather than copy the source into my application?
+
+Yes! But it's a bit fiddly--especially on iOS devices--so it's no longer recommended in the default distribution.
+
+* See [Easy, Modular Code Sharing Across iPhone Apps: Static Libraries and Cross-Project References](http://www.clintharris.net/2009/iphone-app-shared-libraries/) for how to do this on iOS devices.
+* See my [Json Sample Mac App](http://github.com/stig/JsonSampleMac) for how to do this in a Mac application.
+
+## Where did the Custom SDK go?
+
+It was removed in version 2.3 because it was a nightmare to support. Sorry.
+
+## Will you add support for extension X?
+
+Probably not. I focus on creating a strict framework. There are, however, several forks that add various features. Maybe one of them adds the feature you want?
+
+See the [JSON framework network](http://github.com/stig/json-framework/network) for a list of such forks.
+
+## Are there any alternatives?
+
+Yes, there are. TouchJSON, part of [TouchCode](http://code.google.com/p/touchcode/) is a popular alternative. There's also [Yet Another JSON Library](http://lloyd.github.com/yajl/) which can be used in Objective-C apps.
+
+There's a new kid on the block that promises to be very fast: [JSONKit](http://www.mail-archive.com/cocoa-dev@lists.apple.com/msg61077.html). 
+
+## How well does it perform compared to its competitors?
+
+Pretty well. But you don't have to take my word for it. Please see Sam Soffes' [iPhone JSON benchmarks](http://samsoff.es/posts/updated-iphone-json-benchmarks) for an objective review.
+
 
