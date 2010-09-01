@@ -1,13 +1,14 @@
 
-Who uses this framework? For starters the big three: Apple, Google and Yahoo!:
+Who uses this framework? For starters the big two: Apple and Google. These are installed on *every iOS device out there*.
 
 * iOS / iPhone OS version 3.0 and above claims to use this framework. This can be seen by going to Settings -> General -> About -> Legal and scrolling about 1/3 of the way down.
-* Google Maps, included with every iOS/iPhoneOS device. It's a bit difficult to find the link to the legal notices in the app, but it links to http://m.google.com/legalnotices 
-* The official [Flickr for iOS / iPhoneOS][flickr] devices. Click the little 'i' icon in the top left, then the Credits button; scroll down.
-
-[flickr]: http://itunes.apple.com/us/app/flickr/id328407587
+* Google Maps, included with every iOS/iPhoneOS device. It's a bit difficult to find the link to the legal notices in the app, but their [legal notes](http://m.google.com/legalnotices) are online.
 
 Below is a list of other users:
+
+## [Flickr for iOS / iPhoneOS](http://itunes.apple.com/us/app/flickr/id328407587)
+
+Click the little 'i' icon in the top left, then the Credits button; scroll down.
 
 ## [TwitterFon](http://www.naan.net/trac/wiki/TwitterFon)
 
