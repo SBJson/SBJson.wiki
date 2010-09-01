@@ -1,5 +1,5 @@
 
-Who uses this framework? The big three: Apple, Google and Yahoo! for starters. Below are more examples.
+Who uses this framework? For starters the big three: Apple, Google and Yahoo!:
 
 * iOS / iPhone OS version 3.0 and above claims to use this framework. This can be seen by going to Settings -> General -> About -> Legal and scrolling about 1/3 of the way down.
 * Google Maps, included with every iOS/iPhoneOS device. It's a bit difficult to find the link to the legal notices in the app, but it links to http://m.google.com/legalnotices 
