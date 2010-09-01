@@ -57,3 +57,47 @@ Google Quick Search Box is an open source search box that allows you to search d
 
 ikoo lets you read and publish posts (called "clucks") on the Koornk social network.
 
+## [Hudspace](http://itunes.apple.com/app/hudspace/id319792835?mt=8)
+
+Access Huddle.net from the iPhone
+
+## [LastPass](https://lastpass.com/)
+
+For OS X Safari and the iPhone.
+
+## [Pucker for iPhone](http://itunes.apple.com/app/pucker-lite/id304800913?mt=8)
+
+An action/strategy/puzzle game.
+
+* Interfaces with web service for game scores and artificial intelligence
+* Stores game data in NSUserDefaults to provide object persistence compatible with OS 2.0
+
+## [KookJij for iPhone](http://www.kookjij.nl/iphone/app)
+
+Dutch/Belgian recipies app which retreives all data through a JSON interface.
+
+## [PushBirthdays for iPhone](http://pushbirthdays.com)
+
+Uses SBJSON almost everywhere when downloading data from the server
+
+## [WorldView and WorldView Live for iPhone](http://worldviewmobileapp.com/)
+
+WorldView brings the world into your pocket. Watch places all over the world in fullscreen on your iPhone or iPod touch when connected to the internet. Search for a place, for webcams nearby, or take a look at popular webcams from around the world.
+
+## [WebDriver](http://code.google.com/p/selenium/)
+
+The iPhone driver for the WebDriver testing library.
+
+## [dokiru](http://www.dokiru.com/)
+
+dokiru is a location-aware social network that is aimed to serve both general consumers and businesses. It encourages users to get out, discover new places and connect with other people nearby. Users can send messages, share their photos, visit (or “check-in” to) places, see who else on dokiru? is currently visiting, and participate in discussions at those venues.
+
+## [Roadside America](http://www.roadsideamerica.com/mobile/)
+
+Backed up by 25 years of research and the latest eyewitness reports, the Roadside America App for iPhone is your best mobile guide to the weird and wacky along the road.
+
+(It also uses SBJSON to digest all those tasty server responses!)
+
+## [AnyHub for iPhone](http://anyhub.net/)
+
+Uploading client for the popular web service anyhub!
