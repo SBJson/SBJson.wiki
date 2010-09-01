@@ -18,7 +18,7 @@ A simple, fast Twitter Client for your iPhone and iPod Touch. Available through 
 ## SmugMugExport
 http://trac.aarone.org/smexport/
 
-Lets you export photos to [http://smugmug.com/ SmugMug] directly from iPhoto.
+Lets you export photos to [SmugMug](http://smugmug.com/) directly from iPhoto.
 
 ## CouchFS 
 http://code.google.com/p/couchfs/
@@ -46,7 +46,7 @@ http://penguinlovesmusic.de/ and http://code.google.com/p/ipeng/
 It’s the ultimate remote control software for Logitech® Squeezebox™ players and the SqueezeCenter server. Have full control over the music all over your home with your iPhone or iPod touch.
 
 ## QuickConnectiPhone and QuickConnectMac
-[http://sourceforge.net/forum/forum.php?forum_id=898569 QuickConnectiPhone] and [http://sourceforge.net/forum/forum.php?forum_id=888845 QuickConnectMac]
+[QuickConnectiPhone](http://sourceforge.net/forum/forum.php?forum_id=898569) and [QuickConnectMac](http://sourceforge.net/forum/forum.php?forum_id=888845)
 
 These both use it for communication between the JavaScript and Objective-C sides of applications. They are a framework that allows you to write your application in JavaScript and still have it be installable. It is kinda like 'Air for the iPhone/Mac'.
 
