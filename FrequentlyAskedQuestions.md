@@ -90,6 +90,6 @@ There's a new kid on the block that promises to be very fast: [JSONKit](http://w
 
 ## How well does it perform compared to its competitors?
 
-Pretty well. But you don't have to take my word for it. Please see Sam Soffes' [iPhone JSON benchmarks](http://samsoff.es/posts/updated-iphone-json-benchmarks) for an objective review.
+Pretty well. Please see the [[Performance]] page for details.
 
 
