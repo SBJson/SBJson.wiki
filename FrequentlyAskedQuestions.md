@@ -71,6 +71,7 @@ Yes! But it's a bit fiddly--especially on iOS devices--so it's no longer recomme
 
 * See [Easy, Modular Code Sharing Across iPhone Apps: Static Libraries and Cross-Project References](http://www.clintharris.net/2009/iphone-app-shared-libraries/) for how to do this on iOS devices.
 * See my [Json Sample Mac App](http://github.com/stig/JsonSampleMac) for how to do this in a Mac application.
+* See my [Json Sample iPhone App](http://github.com/stig/JsonSampleIPhone) for how to do this in an iPhone/iPod touch/iPad application.
 
 ## Where did the Custom SDK go?
 
