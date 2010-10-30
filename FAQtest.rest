@@ -1,14 +1,17 @@
 .. contents::
 
-## Where is the best place to ask questions?
+Where is the best place to ask questions?
+-------------------------------------------------------------
 
 It depends on the question, but [the mailing list](http://groups.google.com/group/json-framework) is probably your best bet. I am not always available and the group has a lot of knowledgable people that might be able to answer in my place.
 
-## Where do I raise bug reports or feature requests?
+Where do I raise bug reports or feature requests?
+-------------------------------------------------------------
 
 In the new [issue tracker](http://github.com/stig/json-framework/issues). If you provide a patch, or a test, or a good use case, it's much more likely to be fixed/implemented in a timely manner.
 
-## I get a "Library not loaded" error
+I get a "Library not loaded" error
+-------------------------------------------------------------
 
 The full error is something like this:
 ```
