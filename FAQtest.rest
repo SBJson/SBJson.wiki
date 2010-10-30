@@ -83,9 +83,9 @@ Can I link to the framework rather than copy the source into my application?
 
 Yes! But it's a bit fiddly--especially on iOS devices--so it's no longer recommended in the default distribution.
 
-* See [Easy, Modular Code Sharing Across iPhone Apps: Static Libraries and Cross-Project References](http://www.clintharris.net/2009/iphone-app-shared-libraries/) for how to do this on iOS devices.
-* See my [Json Sample Mac App](http://github.com/stig/JsonSampleMac) for how to do this in a Mac application.
-* See my [Json Sample iPhone App](http://github.com/stig/JsonSampleIPhone) for how to do this in an iPhone/iPod touch/iPad application.
+* See [[Easy, Modular Code Sharing Across iPhone Apps: Static Libraries and Cross-Project References|http://www.clintharris.net/2009/iphone-app-shared-libraries/]] for how to do this on iOS devices.
+* See my [[Json Sample Mac App|http://github.com/stig/JsonSampleMac]] for how to do this in a Mac application.
+* See my [[Json Sample iPhone App|http://github.com/stig/JsonSampleIPhone]] for how to do this in an iPhone/iPod touch/iPad application.
 
 Where did the Custom SDK go?
 -----------------------------------------------------------------------------------
@@ -97,7 +97,7 @@ Will you add support for extension X?
 
 Probably not. I focus on creating a strict framework. There are, however, several forks that add various features. Maybe one of them adds the feature you want?
 
-See the [JSON framework network](http://github.com/stig/json-framework/network) for a list of such forks.
+See the [[JSON framework network|http://github.com/stig/json-framework/network] for a list of such forks.
 
 Are there any alternatives?
 -----------------------------------------------------------------------------------
