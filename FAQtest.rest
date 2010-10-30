@@ -7,12 +7,12 @@ Frequently Asked Questions
 Where is the best place to ask questions?
 -------------------------------------------------------------
 
-It depends on the question, but [the mailing list](http://groups.google.com/group/json-framework) is probably your best bet. I am not always available and the group has a lot of knowledgable people that might be able to answer in my place.
+It depends on the question, but [[the mailing list|http://groups.google.com/group/json-framework]] is probably your best bet. I am not always available and the group has a lot of knowledgable people that might be able to answer in my place.
 
 Where do I raise bug reports or feature requests?
 -------------------------------------------------------------
 
-In the new [issue tracker](http://github.com/stig/json-framework/issues). If you provide a patch, or a test, or a good use case, it's much more likely to be fixed/implemented in a timely manner.
+In the new [[issue tracker|http://github.com/stig/json-framework/issues]]. If you provide a patch, or a test, or a good use case, it's much more likely to be fixed/implemented in a timely manner.
 
 I get a "Library not loaded" error
 ----------------------------------------------
@@ -102,12 +102,11 @@ See the [[JSON framework network|http://github.com/stig/json-framework/network] 
 Are there any alternatives?
 -----------------------------------------------------------------------------------
 
-Yes, there are. TouchJSON, part of [TouchCode](http://code.google.com/p/touchcode/) is a popular alternative. There's also [Yet Another JSON Library](http://lloyd.github.com/yajl/) which can be used in Objective-C apps.
+Yes, there are. TouchJSON, part of [[TouchCode|http://code.google.com/p/touchcode/]] is a popular alternative. There's also [[Yet Another JSON Library|http://lloyd.github.com/yajl/]] which can be used in Objective-C apps.
 
-There's a new kid on the block that promises to be very fast: [JSONKit](http://www.mail-archive.com/cocoa-dev@lists.apple.com/msg61077.html). 
+There's a new kid on the block that promises to be very fast: [[JSONKit|http://www.mail-archive.com/cocoa-dev@lists.apple.com/msg61077.html]]. 
 
 How well does it perform compared to its competitors?
 -----------------------------------------------------------------------------------
 
 Pretty well. Please see the [[Performance]] page for details.
-
