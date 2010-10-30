@@ -15,7 +15,7 @@ Where do I raise bug reports or feature requests?
 In the new [issue tracker](http://github.com/stig/json-framework/issues). If you provide a patch, or a test, or a good use case, it's much more likely to be fixed/implemented in a timely manner.
 
 I get a "Library not loaded" error
--------------------------------------------------------------
+----------------------------------------------
 
 The full error is something like this:
 ```
@@ -31,7 +31,8 @@ I'm guessing this is this on an iOS device. Dynamic libraries are not supported 
 
 
 
-## The parser fails to parse string X
+The parser fails to parse string X
+------------------------------------------------
 
 Are you *sure* it's legal JSON? This framework is really strict, so won't accept stuff that (apparently) several validators accepts. In particular, literal TAB, NEWLINE or CARRIAGE RETURN (and all other control characters) characters in string tokens are disallowed, but can be very difficult to spot. (These characters are allowed *between* tokens, of course.)
 
@@ -41,7 +42,8 @@ If you get something like the below (the number may vary) then one of your strin
     NSLocalizedDescription = "Unescaped control character '0x9'";
 ```
 
-### How to get errorTrace from SBJsonParser
+How to get errorTrace from SBJsonParser
+-------------------------------------------------------------
 
 To help you figure out what the error is you may find it handy to use the `errorTrace` method:
 
@@ -52,11 +54,13 @@ To help you figure out what the error is you may find it handy to use the `error
         NSLog(@"Error trace: %@", parser.errorTrace);
 ```
 
-### How to get errorTrace when using -[NSString JSONValue]
+How to get errorTrace when using -[NSString JSONValue]
+-----------------------------------------------------------------------------------
 
 You're in luck. For versions 2.2 and above the error trace will automatically be printed to the Console log.
 
-## My app works in the iOS Simulator, but crashes on the device
+My app works in the iOS Simulator, but crashes on the device
+------------------------------------------------------------------------------------------
 
 *You should only encounter this error if you're linking to the static library rather than including the source directly.*
 
@@ -66,15 +70,16 @@ The solution is to include the linker flag `-all_load` in addition to `-ObjC`. I
 
 (Thanks to Greg Pasquariello)
 
-## Are there any tutorials?
-
-Yes there are! These are all tutorials provided by third-party people:
+Are there any tutorials?
+----------------------------------
+Yes! These are all tutorials provided by third-party people:
 
 * [JSON Framework for iPhone](http://iphonedevelopertips.com/networking/json-framework-for-iphone.html) - a Flickr tutorial in three parts by John Muchow.
 * [JSON Over HTTP On The iPhone](http://www.mobileorchard.com/tutorial-json-over-http-on-the-iphone/) - by Dan Grigsby.
 * [AS3 to Cocoa touch: JSON](http://andyj.be.s79833.gridserver.com/blog/?p=52) by Andy Jacobs.
 
-## Can I link to the framework rather than copy the source into my application?
+Can I link to the framework rather than copy the source into my application?
+-----------------------------------------------------------------------------------
 
 Yes! But it's a bit fiddly--especially on iOS devices--so it's no longer recommended in the default distribution.
 
@@ -82,23 +87,27 @@ Yes! But it's a bit fiddly--especially on iOS devices--so it's no longer recomme
 * See my [Json Sample Mac App](http://github.com/stig/JsonSampleMac) for how to do this in a Mac application.
 * See my [Json Sample iPhone App](http://github.com/stig/JsonSampleIPhone) for how to do this in an iPhone/iPod touch/iPad application.
 
-## Where did the Custom SDK go?
+Where did the Custom SDK go?
+-----------------------------------------------------------------------------------
 
 It was removed in version 2.3 because it was a nightmare to support. Sorry.
 
-## Will you add support for extension X?
+Will you add support for extension X?
+-----------------------------------------------------------------------------------
 
 Probably not. I focus on creating a strict framework. There are, however, several forks that add various features. Maybe one of them adds the feature you want?
 
 See the [JSON framework network](http://github.com/stig/json-framework/network) for a list of such forks.
 
-## Are there any alternatives?
+Are there any alternatives?
+-----------------------------------------------------------------------------------
 
 Yes, there are. TouchJSON, part of [TouchCode](http://code.google.com/p/touchcode/) is a popular alternative. There's also [Yet Another JSON Library](http://lloyd.github.com/yajl/) which can be used in Objective-C apps.
 
 There's a new kid on the block that promises to be very fast: [JSONKit](http://www.mail-archive.com/cocoa-dev@lists.apple.com/msg61077.html). 
 
-## How well does it perform compared to its competitors?
+How well does it perform compared to its competitors?
+-----------------------------------------------------------------------------------
 
 Pretty well. Please see the [[Performance]] page for details.
 
