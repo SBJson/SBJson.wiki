@@ -8,7 +8,7 @@ I get a lot of questions like these:
 
 First: thanks for asking! :-)
 
-Second: Yes, I (now) do. Despite what I have previously said elsewhere (on StackOverflow and elsewhere) I now believe that the BSD license I'm using requires you to put an attribution in your app (or documentation) where people can see it. I realise that it can be hard to find the right place for this information, so here's a list of examples of how other people have dealt with this, to give you some ideas:
+Second: Yes, I (now) do. Despite what I have previously said elsewhere (on [[StackOverflow|http://stackoverflow.com/questions/670978/using-bsd-licensed-libraries-on-iphone]] and elsewhere) I now believe that the BSD license I'm using requires you to put an attribution in your app (or documentation) where people can see it. I realise that it can be hard to find the right place for this information, so here's a list of examples of how other people have dealt with this, to give you some ideas:
 
 * iOS: In Settings: General -> About -> Legal.
 * Facebook: In Settings: Facebook -> About.
