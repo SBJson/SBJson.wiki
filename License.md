@@ -18,4 +18,4 @@ Second: Yes, I (now) do. Despite what I have previously said elsewhere (on Stack
 
 # Amnesty for version 1.x and 2.x releases
 
-I previously gave the advice that attribution was not necessary. I hereby grant amnesty from the attribution clause for apps using any release prior to the 3.0 series (including any alpha / beta releases).
+I previously gave the (bad) advice that attribution was not necessary. I hereby grant amnesty from the attribution clause for apps using any release *prior to the 3.0 series* (including any alpha / beta releases). 
