@@ -96,7 +96,7 @@ Will you add support for extension X?
 
 Probably not. I focus on creating a strict framework. There are, however, several forks that add various features. Maybe one of them adds the feature you want?
 
-See the [[JSON framework network|http://github.com/stig/json-framework/network] for a list of such forks.
+See the [[JSON framework network|http://github.com/stig/json-framework/network]] for a list of such forks.
 
 Are there any alternatives?
 -----------------------------------------------------------------------------------
