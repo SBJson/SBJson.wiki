@@ -105,7 +105,7 @@ Yes, there are. TouchJSON, part of [[TouchCode|http://code.google.com/p/touchcod
 
 There's a new kid on the block that promises to be very fast: [[JSONKit|http://www.mail-archive.com/cocoa-dev@lists.apple.com/msg61077.html]]. 
 
-Starting in Mac OS X 10.7, JSON support has been added into Foundation with the [[NSJSONSerialization|https://developer.apple.com/library/mac/#documentation/Foundation/Reference/NSJSONSerialization_Class/Reference/Reference.html]] class.
+Starting in Mac OS X 10.7 and iOS 5, JSON support has been added into Foundation with the [[NSJSONSerialization|https://developer.apple.com/library/mac/#documentation/Foundation/Reference/NSJSONSerialization_Class/Reference/Reference.html]] class.
 
 How well does it perform compared to its competitors?
 -----------------------------------------------------------------------------------
