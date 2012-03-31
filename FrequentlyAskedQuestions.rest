@@ -103,7 +103,3 @@ There's a new kid on the block that promises to be very fast: [[JSONKit|http://w
 
 Starting in Mac OS X 10.7 and iOS 5, JSON support has been added into Foundation with the [[NSJSONSerialization|https://developer.apple.com/library/mac/#documentation/Foundation/Reference/NSJSONSerialization_Class/Reference/Reference.html]] class.
 
-How well does it perform compared to its competitors?
------------------------------------------------------------------------------------
-
-Pretty well. Please see the [[Performance]] page for details.
