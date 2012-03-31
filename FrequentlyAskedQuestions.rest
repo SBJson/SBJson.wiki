@@ -11,7 +11,7 @@ It depends on the question, but [[the mailing list|http://groups.google.com/grou
 Where do I raise bug reports or feature requests?
 -------------------------------------------------------------
 
-In the new [[issue tracker|http://github.com/stig/json-framework/issues]]. If you provide a patch, or a test, or a good use case, it's much more likely to be fixed/implemented in a timely manner.
+In the [[issue tracker|http://github.com/stig/json-framework/issues]]. If you provide a patch, or a test, or a good use case, it's much more likely to be fixed/implemented in a timely manner.
 
 I get a "Library not loaded" error
 ----------------------------------------------
@@ -80,11 +80,7 @@ Yes! These are all tutorials provided by third-party people:
 Can I link to the framework rather than copy the source into my application?
 -----------------------------------------------------------------------------------
 
-Yes! But it's a bit fiddly--especially on iOS devices--so it's no longer recommended in the default distribution.
-
-* See [[Easy, Modular Code Sharing Across iPhone Apps: Static Libraries and Cross-Project References|http://www.clintharris.net/2009/iphone-app-shared-libraries/]] for how to do this on iOS devices.
-* See my [[Json Sample Mac App|http://github.com/stig/JsonSampleMac]] for how to do this in a Mac application.
-* See my [[Json Sample iPhone App|http://github.com/stig/JsonSampleIPhone]] for how to do this in an iPhone/iPod touch/iPad application.
+Yes! This is how I use it. Recent versions of Xcode (4.2 and above) have made this much simpler, however this has changed so many times that I do no longer try to document how to do it. Please read the Xcode documentation for your particular version of Xcode for how to do this.
 
 Where did the Custom SDK go?
 -----------------------------------------------------------------------------------
