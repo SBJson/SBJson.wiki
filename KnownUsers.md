@@ -1,6 +1,6 @@
-Who uses this framework? These two are installed on *every iOS device out there*:
+Who uses this library? 
 
-* iOS / iPhone OS version 3.0 and above uses this framework. This can be seen by going to Settings -> General -> About -> Legal and scrolling about 1/3 of the way down.
+* iOS / iPhone OS version 3.0 and above credits this library. This can be seen by going to Settings -> General -> About -> Legal and scrolling about 1/3 of the way down.
 * Google Maps, included with every iOS/iPhoneOS device. It's a bit difficult to find the link to the legal notices in the app, but their [legal notes](http://m.google.com/legalnotices) are online.
 
 Below is a list of other users:
