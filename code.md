@@ -1,13 +1,13 @@
-`// JSON string -> NSDictionary
+JSON string -> NSDictionary:
 
-NSString *jsonString = @ "{"foo": "bar"}" ;
+    NSString *jsonString = @"{"foo": "bar"}";
 
-NSDictionary *dictionary = [jsonString JSONValue];
+    NSDictionary *dictionary = [jsonString JSONValue];
 
-NSLog(@ "Dictionary value for "foo" is "%@"" , [dictionary objectForKey:@ "foo" ]);
+    NSLog(@ "Dictionary value for "foo" is "%@"", [dictionary objectForKey:@"foo"]);
 
-// NSDictionary -> JSON string
+NSDictionary -> JSON string:
 
-NSString *newJsonString = [dictionary JSONRepresentation];
+    NSString *newJSONString = [dictionary JSONRepresentation];
 
 `
